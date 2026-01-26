@@ -27,7 +27,7 @@ model = YOLO("yolov8n.pt")
 model.train(data="data.yaml", epochs=30, imgsz=640)
 
 ```
-<img width="630" height="470" alt="Unknown" src="https://github.com/user-attachments/assets/8a580f6c-b63d-4049-8149-6dcfda30f56b" />
+<img width="2250" height="1500" alt="BoxPR_curve" src="https://github.com/user-attachments/assets/c1b13c32-e596-438e-8419-f0502a9875fc" />
 
 <img width="640" height="512" alt="Unknown-3" src="https://github.com/user-attachments/assets/34514247-ada4-4091-81c0-64d324f7c8b1" />
 
