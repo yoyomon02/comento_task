@@ -1,0 +1,8 @@
+
+{
+  "name": "Smart Receipt Scanner",
+  "description": "An AI-powered utility to extract store name, total amount, and date from receipt images using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
