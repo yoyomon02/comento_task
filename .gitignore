@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# YOLO outputs
+runs/
+preds_demo/
+
+# datasets
+train/
+valid/
+test/
+
+# weights
+*.pt
+*.zip
+.DS_Store

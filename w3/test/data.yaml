@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['bicycle', 'car', 'dog', 'person']
+
+roboflow:
+  workspace: comentocvtask
+  project: person-car-dog-bicycle-t4cdl
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/comentocvtask/person-car-dog-bicycle-t4cdl/dataset/1
